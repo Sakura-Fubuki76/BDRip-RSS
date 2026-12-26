@@ -1,0 +1,3 @@
+# Local development only. Production credentials are managed as Workers secrets.
+ADMIN_TOKEN=local-development-only
+PUSH_ENABLED=false
